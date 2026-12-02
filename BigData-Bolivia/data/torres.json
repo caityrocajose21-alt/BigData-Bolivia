@@ -1,0 +1,560 @@
+[
+  {
+    "torre_id": "BEN-001",
+    "nombre": "Trinidad Centro - Plaza Ballivián",
+    "lat": -14.8347,
+    "lon": -64.9042,
+    "depto": "Beni",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "BEN-002",
+    "nombre": "Trinidad Campus UABJB",
+    "lat": -14.821,
+    "lon": -64.895,
+    "depto": "Beni",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "BEN-003",
+    "nombre": "Trinidad Aeropuerto J. Henrich",
+    "lat": -14.8194,
+    "lon": -64.9178,
+    "depto": "Beni",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "BEN-004",
+    "nombre": "Riberalta Norte Amazonía",
+    "lat": -10.9833,
+    "lon": -66.1,
+    "depto": "Beni",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "BEN-005",
+    "nombre": "Guayaramerín Frontera Mamoré",
+    "lat": -10.8361,
+    "lon": -65.3614,
+    "depto": "Beni",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "BEN-006",
+    "nombre": "San Borja Ganadera",
+    "lat": -14.8583,
+    "lon": -66.85,
+    "depto": "Beni",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "SCZ-001",
+    "nombre": "SCZ Equipetrol Empresarial",
+    "lat": -17.7689,
+    "lon": -63.1932,
+    "depto": "Santa Cruz",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "SCZ-002",
+    "nombre": "SCZ Plan 3000 Comercial",
+    "lat": -17.8285,
+    "lon": -63.1342,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "SCZ-003",
+    "nombre": "SCZ Parque Industrial",
+    "lat": -17.7542,
+    "lon": -63.1415,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "SCZ-004",
+    "nombre": "SCZ Villa 1ro de Mayo",
+    "lat": -17.795,
+    "lon": -63.14,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "SCZ-005",
+    "nombre": "SCZ Urubó Residencial",
+    "lat": -17.752,
+    "lon": -63.22,
+    "depto": "Santa Cruz",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "SCZ-006",
+    "nombre": "Montero Centro Cañero",
+    "lat": -17.3411,
+    "lon": -63.2558,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "SCZ-007",
+    "nombre": "Warnes Parque Logístico",
+    "lat": -17.5167,
+    "lon": -63.1667,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "SCZ-008",
+    "nombre": "Cotoca Santuario",
+    "lat": -17.7539,
+    "lon": -62.9986,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "SCZ-009",
+    "nombre": "Camiri Petrolera",
+    "lat": -20.0392,
+    "lon": -63.5186,
+    "depto": "Santa Cruz",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "SCZ-010",
+    "nombre": "Puerto Suárez Frontera",
+    "lat": -18.9667,
+    "lon": -57.8,
+    "depto": "Santa Cruz",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "SCZ-011",
+    "nombre": "San Ignacio de Velasco Chiquitos",
+    "lat": -16.3667,
+    "lon": -60.95,
+    "depto": "Santa Cruz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "SCZ-012",
+    "nombre": "Vallegrande Valles",
+    "lat": -18.4897,
+    "lon": -64.1064,
+    "depto": "Santa Cruz",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "LPZ-001",
+    "nombre": "LPZ El Prado Gubernamental",
+    "lat": -16.5005,
+    "lon": -68.1328,
+    "depto": "La Paz",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "LPZ-002",
+    "nombre": "LPZ Sopocachi Cultural",
+    "lat": -16.5122,
+    "lon": -68.1275,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "LPZ-003",
+    "nombre": "LPZ Miraflores Hospitales",
+    "lat": -16.498,
+    "lon": -68.118,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "LPZ-004",
+    "nombre": "LPZ San Miguel Zona Sur",
+    "lat": -16.5392,
+    "lon": -68.0803,
+    "depto": "La Paz",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "LPZ-005",
+    "nombre": "LPZ Achumani Valle del Sol",
+    "lat": -16.535,
+    "lon": -68.065,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "LPZ-006",
+    "nombre": "El Alto Ceja Distribuidor",
+    "lat": -16.51,
+    "lon": -68.16,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "LPZ-007",
+    "nombre": "El Alto Senkata Industrial",
+    "lat": -16.565,
+    "lon": -68.175,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "LPZ-008",
+    "nombre": "El Alto Aeropuerto El Alto",
+    "lat": -16.5133,
+    "lon": -68.1922,
+    "depto": "La Paz",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "LPZ-009",
+    "nombre": "Viacha Ferroviaria",
+    "lat": -16.65,
+    "lon": -68.3,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "LPZ-010",
+    "nombre": "Copacabana Lago Titicaca",
+    "lat": -16.1667,
+    "lon": -69.0833,
+    "depto": "La Paz",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "LPZ-011",
+    "nombre": "Caranavi Yungas Cafetalero",
+    "lat": -15.82,
+    "lon": -67.57,
+    "depto": "La Paz",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "LPZ-012",
+    "nombre": "Patacamaya Altiplano Central",
+    "lat": -17.2333,
+    "lon": -67.9167,
+    "depto": "La Paz",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "CBB-001",
+    "nombre": "CBB Cala Cala Norte",
+    "lat": -17.375,
+    "lon": -66.16,
+    "depto": "Cochabamba",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "CBB-002",
+    "nombre": "CBB La Cancha Mercado Sur",
+    "lat": -17.402,
+    "lon": -66.158,
+    "depto": "Cochabamba",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "CBB-003",
+    "nombre": "Quillacollo Santuario Urcupiña",
+    "lat": -17.398,
+    "lon": -66.279,
+    "depto": "Cochabamba",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "CBB-004",
+    "nombre": "Sacaba Valle Alto",
+    "lat": -17.4042,
+    "lon": -66.04,
+    "depto": "Cochabamba",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "CBB-005",
+    "nombre": "Tiquipaya Ciudad de las Flores",
+    "lat": -17.3381,
+    "lon": -66.2178,
+    "depto": "Cochabamba",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "CBB-006",
+    "nombre": "Punata Valle Alto",
+    "lat": -17.5458,
+    "lon": -65.8347,
+    "depto": "Cochabamba",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "CBB-007",
+    "nombre": "Colcapirhua Integración",
+    "lat": -17.3917,
+    "lon": -66.2361,
+    "depto": "Cochabamba",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "CBB-008",
+    "nombre": "Villa Tunari Trópico Chapare",
+    "lat": -16.9744,
+    "lon": -65.4217,
+    "depto": "Cochabamba",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "ORU-001",
+    "nombre": "Oruro Plaza Castro de Padilla",
+    "lat": -17.9667,
+    "lon": -67.1167,
+    "depto": "Oruro",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "ORU-002",
+    "nombre": "Oruro Zona Sud Minera",
+    "lat": -17.99,
+    "lon": -67.105,
+    "depto": "Oruro",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "ORU-003",
+    "nombre": "Oruro Terminal Terrestre",
+    "lat": -17.955,
+    "lon": -67.108,
+    "depto": "Oruro",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "ORU-004",
+    "nombre": "Challapata Altiplano Sur",
+    "lat": -18.9,
+    "lon": -66.7667,
+    "depto": "Oruro",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "ORU-005",
+    "nombre": "Huanuni Complejo Minero",
+    "lat": -18.2833,
+    "lon": -66.8333,
+    "depto": "Oruro",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "POT-001",
+    "nombre": "Potosí Centro Histórico Cerro Rico",
+    "lat": -19.5836,
+    "lon": -65.7531,
+    "depto": "Potosí",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "POT-002",
+    "nombre": "Potosí San Roque Minero",
+    "lat": -19.575,
+    "lon": -65.765,
+    "depto": "Potosí",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "POT-003",
+    "nombre": "Uyuni Salar Turístico",
+    "lat": -20.4631,
+    "lon": -66.825,
+    "depto": "Potosí",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "POT-004",
+    "nombre": "Llallagua Siglo XX",
+    "lat": -18.4239,
+    "lon": -66.5839,
+    "depto": "Potosí",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "POT-005",
+    "nombre": "Tupiza Chichas",
+    "lat": -21.4433,
+    "lon": -65.7183,
+    "depto": "Potosí",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "CHQ-001",
+    "nombre": "Sucre Plaza 25 de Mayo Capital",
+    "lat": -19.0478,
+    "lon": -65.2594,
+    "depto": "Chuquisaca",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "CHQ-002",
+    "nombre": "Sucre Parque Bolívar",
+    "lat": -19.04,
+    "lon": -65.263,
+    "depto": "Chuquisaca",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "CHQ-003",
+    "nombre": "Sucre Ciudad Universitaria USFX",
+    "lat": -19.055,
+    "lon": -65.25,
+    "depto": "Chuquisaca",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "CHQ-004",
+    "nombre": "Monteagudo Chaco Chuquisaqueño",
+    "lat": -19.8,
+    "lon": -63.9556,
+    "depto": "Chuquisaca",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "CHQ-005",
+    "nombre": "Tarabuco Textil Originario",
+    "lat": -19.1833,
+    "lon": -64.9167,
+    "depto": "Chuquisaca",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "TAR-001",
+    "nombre": "Tarija Centro El Molino",
+    "lat": -21.5355,
+    "lon": -64.7296,
+    "depto": "Tarija",
+    "tecnologia": "5G NR",
+    "frec_mhz": 3500
+  },
+  {
+    "torre_id": "TAR-002",
+    "nombre": "Tarija San Martín Mercado",
+    "lat": -21.528,
+    "lon": -64.735,
+    "depto": "Tarija",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "TAR-003",
+    "nombre": "Yacuiba Gran Chaco Frontera",
+    "lat": -22.0164,
+    "lon": -63.6778,
+    "depto": "Tarija",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 2600
+  },
+  {
+    "torre_id": "TAR-004",
+    "nombre": "Bermejo Frontera Argentina",
+    "lat": -22.7308,
+    "lon": -64.3378,
+    "depto": "Tarija",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "TAR-005",
+    "nombre": "Villamontes Pilcomayo Gasífera",
+    "lat": -21.2589,
+    "lon": -63.45,
+    "depto": "Tarija",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "PAN-001",
+    "nombre": "Cobija Centro Aduana Frontera",
+    "lat": -11.0267,
+    "lon": -68.7692,
+    "depto": "Pando",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 1900
+  },
+  {
+    "torre_id": "PAN-002",
+    "nombre": "Cobija Puerto Alto Río Acre",
+    "lat": -11.015,
+    "lon": -68.75,
+    "depto": "Pando",
+    "tecnologia": "4G LTE",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "PAN-003",
+    "nombre": "Porvenir Cruce Amazónico",
+    "lat": -11.2333,
+    "lon": -68.6833,
+    "depto": "Pando",
+    "tecnologia": "Microondas",
+    "frec_mhz": 700
+  },
+  {
+    "torre_id": "PAN-004",
+    "nombre": "Bella Flor Castañera",
+    "lat": -11.5167,
+    "lon": -67.6833,
+    "depto": "Pando",
+    "tecnologia": "Microondas",
+    "frec_mhz": 1900
+  }
+]
